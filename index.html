@@ -3,88 +3,233 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#210d1c">
-<title>10,000 Sorrys — For Ashi 💗</title>
+<meta name="theme-color" content="#26133d">
+<title>Eight Little Pages of Sorry — For Ashi 💜</title>
 <style>
 *{box-sizing:border-box}
-:root{--pink:#ffd5e5;--rose:#ff8db8;--cream:#fff8fb;--ink:#351b2a}
+:root{--lilac:#e8d5ff;--pink:#ffcde7;--plum:#3a214e;--deep:#21132e}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--cream);background:#210d1c;overflow-x:hidden}
-#bgVideo{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3;filter:brightness(.42) saturate(.8)}
-.veil{position:fixed;inset:0;background:linear-gradient(135deg,rgba(28,8,22,.68),rgba(83,19,49,.62));z-index:-2}
-main{width:min(900px,92%);margin:0 auto;padding:34px 0 60px}
-.hero{text-align:center;padding:34px 12px 26px}
-.kicker{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:#ffd3e4}
-h1{font-size:clamp(38px,8vw,74px);line-height:1.02;margin:16px 0;color:#fff0f6;text-shadow:0 4px 22px #ff8db855}
-.subtitle{font-size:clamp(17px,3.5vw,24px);color:#ffd5e5}
-.card{background:rgba(255,247,251,.94);color:var(--ink);border:1px solid #ffd5e5;border-radius:26px;padding:clamp(18px,4vw,38px);box-shadow:0 18px 60px #0006;backdrop-filter:blur(7px)}
-.picture{width:100%;max-height:560px;object-fit:contain;border-radius:18px;background:#fff;margin:0 auto 24px;display:block}
-h2{text-align:center;color:#a53f70;font-size:clamp(25px,5vw,39px);margin:18px 0}
-.letter{font-size:clamp(17px,3.3vw,21px);line-height:1.8}
-.letter p{margin:0 0 18px}
-.signature{text-align:center;font-size:25px;color:#a53f70;margin:28px 0 4px}
-.sorry-box{margin-top:26px;text-align:center;padding:24px 12px;border-radius:20px;background:linear-gradient(135deg,#ffe6ef,#fff7fb)}
-.sorry-count{font-size:clamp(35px,8vw,64px);font-weight:bold;color:#b13d74}
-.sorry-label{font:13px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#88445f}
-.sorry-wall{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:7px}
-.sorry-word{font:13px Arial,sans-serif;background:#fff;border:1px solid #f8c5d9;border-radius:20px;padding:8px 4px;color:#a33b6b}
-button{display:block;margin:28px auto 0;border:0;border-radius:30px;padding:14px 24px;background:#b83e78;color:white;font-size:16px;cursor:pointer;box-shadow:0 7px 18px #b83e7844}
-footer{text-align:center;color:#ffd9e7;font-size:14px;padding:28px 10px}
-.hearts{position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.3}
-@media(max-width:500px){main{padding-top:16px}.hero{padding-top:25px}.card{border-radius:20px}}
+body{margin:0;min-height:100vh;color:#fff8ff;font-family:Georgia,'Times New Roman',serif;background:#21132e}
+.bg{position:fixed;inset:0;background:url('purple-flower-background.jpg') center center/cover no-repeat;z-index:-3}
+.shade{position:fixed;inset:0;background:linear-gradient(180deg,rgba(20,9,33,.55),rgba(36,15,55,.78));z-index:-2}
+main{width:min(850px,92%);margin:auto;padding:24px 0 45px}
+header{text-align:center;padding:28px 10px 22px}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#f6d9ff}
+h1{font-size:clamp(34px,7vw,65px);line-height:1.06;margin:15px 0;color:#fff3ff;text-shadow:0 4px 20px #27113e}
+.lead{font-size:clamp(16px,3vw,22px);color:#ffe2f4;line-height:1.5}
+.page{display:none;background:rgba(255,248,255,.95);color:#382344;border:1px solid #f2d8ff;border-radius:26px;padding:clamp(18px,4vw,36px);box-shadow:0 16px 50px #14091f70;backdrop-filter:blur(5px)}
+.page.active{display:block;animation:appear .55s ease}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+h2{text-align:center;color:#8c4eae;font-size:clamp(25px,5vw,38px);margin:8px 0 20px}
+.msg{font-size:clamp(17px,3.4vw,21px);line-height:1.8}
+.msg p{margin:0 0 17px}
+.cats{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:22px 0}
+.cats img{width:min(100%,320px);max-height:330px;object-fit:contain;background:#fff;border-radius:18px;border:1px solid #f3d4ef}
+.cat-video{width:100%;max-width:540px;display:block;margin:22px auto;border-radius:18px;background:#241335}
+.nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:25px}
+button{border:0;border-radius:30px;padding:13px 22px;background:#8d50b3;color:white;font-size:15px;font-weight:bold;cursor:pointer;box-shadow:0 6px 18px #8d50b344}
+button.secondary{background:#ead8f7;color:#603779}
+.progress{text-align:center;font:13px Arial,sans-serif;color:#f4dcff;margin:16px}
+.final{text-align:center;color:#8c4eae;font-size:24px;margin-top:20px}
+.sorry-area{margin-top:28px;background:#f7e9ff;border-radius:20px;padding:20px;text-align:center}
+.sorry-count{font-size:clamp(38px,8vw,65px);font-weight:bold;color:#8745a9}
+.sorry-area p{line-height:1.6}
+.sorry-wall{max-height:360px;overflow:auto;white-space:normal;line-height:1.9;color:#7a3e9a;font:13px Arial,sans-serif;background:#fff;border-radius:14px;padding:14px;margin-top:14px}
+footer{text-align:center;padding:24px 10px;color:#ffe5fa;font-size:14px;line-height:1.6}
+@media(max-width:480px){main{padding-top:10px}.page{border-radius:20px}.nav button{flex:1}}
+
+.tap-cat-wrap{text-align:center;margin:24px 0;padding:22px;background:linear-gradient(135deg,#fff0fa,#f1e5ff);border-radius:22px}
+.tap-cat{width:min(260px,75%);max-height:280px;object-fit:contain;border-radius:18px;cursor:pointer;user-select:none;transition:transform .18s}
+.tap-cat:active{transform:scale(.94)}
+.tap-hint{font-size:18px;color:#7c459a;font-weight:bold;margin:12px 0}
+.tap-count{font:14px Arial,sans-serif;color:#8b5aa6}
+.heart-burst{position:fixed;z-index:99;pointer-events:none;font-size:25px;animation:heartFly 1.35s ease-out forwards}
+@keyframes heartFly{0%{opacity:0;transform:translate(0,0) scale(.45)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),-150px) scale(1.5) rotate(var(--rot))}}
+#forgivenReveal{display:none;margin-top:22px;text-align:center;padding:22px;background:linear-gradient(135deg,#ffe0f3,#e8d9ff);border-radius:22px;color:#6d328d}
+#forgivenReveal h3{font-size:clamp(28px,6vw,44px);margin:10px 0;color:#9b3eaf}
+#forgivenReveal p{font-size:21px;line-height:1.6}
+
 </style>
 </head>
 <body>
-<video id="bgVideo" autoplay muted loop playsinline preload="auto">
-  <source src="sorry-background.mp4" type="video/mp4">
-</video>
-<div class="veil"></div>
+<div class="bg"></div><div class="shade"></div>
 <main>
-  <header class="hero">
-    <div class="kicker">A little page, a very big apology</div>
-    <h1>I'm truly sorry,<br>Ashi 💗</h1>
-    <div class="subtitle">For the words I wish I could take back, and the feelings I never wanted to hurt.</div>
-  </header>
-  <section class="card">
-    <img class="picture" src="sorry-picture.jpg" alt="Cute little characters highlighting the most important thing">
-    <h2>To my sweetest Ashi</h2>
-    <div class="letter">
-      <p>I’m sorry. Not just because things feel different now, and not just because I wish everything could go back to how it was. I’m sorry because your feelings matter, and I should have treated them with more care.</p>
-      <p>Sometimes words leave our hearts before our minds have had the chance to think. But that doesn’t make hurtful words okay. I wish I had paused, understood you better, and chosen gentleness instead.</p>
-      <p>You deserve kindness, patience, honesty, and respect. You deserve to feel heard—not confused, not pressured, and never like your feelings are too much. I’m sorry if I made you feel otherwise.</p>
-      <p>I can’t erase what happened with a pretty page or a thousand sweet words. All I can do is mean this apology, learn from it, and try to be more thoughtful from here. I won’t ask you to forgive me before you’re ready, or expect you to pretend nothing happened.</p>
-      <p>If you ever feel like talking, I’ll listen with an open heart. If you need space, I’ll respect that too. No pressure—just a sincere apology, and a wish that your heart feels lighter.</p>
-      <p>And if I could underline one thing in this whole little page, it would be this: <strong>you matter, your feelings matter, and I’m sorry I didn’t show that well enough.</strong></p>
-    </div>
-    <div class="signature">With a truly sorry heart 💗</div>
-    <div class="sorry-box">
-      <div class="sorry-count">10,000</div>
-      <div class="sorry-label">Sorrys, all meant sincerely</div>
-      <p style="font-size:18px;line-height:1.6">One for every moment I wish I had chosen better words. And one more—not to make you feel obligated, but because I genuinely am sorry.</p>
-      <button id="showSorry">Open all 10,000 sorrys 💌</button>
-      <div id="sorryWall" class="sorry-wall" hidden></div>
-    </div>
-  </section>
-  <footer>Made with care, not to pressure you—just to say I'm sorry. 🌷</footer>
+<header>
+<div class="eyebrow">A little garden of apologies 🌷</div>
+<h1>For my little lily,<br>Ashi 💜</h1>
+<div class="lead">Eight tiny pages, one sincere apology,<br>and a whole lot of care.</div>
+</header>
+
+<section class="page active" data-page="0">
+<h2>🌸 Page 1 — A little sorry</h2>
+<div class="msg">
+<p>Hiii, my sweet Ashi… 🥺💗 Imagine a tiny kitten holding a flower and quietly bringing you this page. It has one little message to deliver: <strong>I’m truly sorry.</strong></p>
+<p>I’m sorry for what I said and for any hurt my words caused. I wish I had paused, thought a little more, and chosen softer words. You deserved kindness and care from me.</p>
+<p>This page isn’t here to make you forgive me quickly. It’s just my small, sincere way of saying that I know I should have done better. 🌷</p>
+</div>
+<div class="cats"><img src="sorry-picture.jpg" alt="Cute little characters"><img src="kitty-sorry.jpg" alt="Kitten saying sorry"></div>
+<div class="nav"><button onclick="go(1)">Turn the page 💌</button></div>
+</section>
+
+<section class="page" data-page="1">
+<h2>🪻 Page 2 — Please stay yourself</h2>
+<div class="msg">
+<p>Ashi, there’s something I really want you to know: <strong>I don’t want you to change yourself for me.</strong></p>
+<p>I love the way you are—the little things that make you you, your personality, your way of thinking, your silly moments, your softness, your spark, and all those tiny details that make you special. 💜</p>
+<p>You don’t have to become quieter, different, more perfect, or someone else just to make me happy. I want you to feel free to be your real self. Your individuality is something to treasure, not something to fix.</p>
+<p>And if we ever misunderstand each other, I hope we can talk gently and learn—not ask either of us to lose who we are. 🌼</p>
+</div>
+<div class="nav"><button class="secondary" onclick="go(0)">← Back</button><button onclick="go(2)">Next page 🌷</button></div>
+</section>
+
+<section class="page" data-page="2">
+<h2>🐰 Page 3 — Your feelings matter</h2>
+<div class="msg">
+<p>Your feelings aren’t too much, and you are never silly for feeling something deeply. If my words made you feel unheard, upset, or misunderstood, I’m sorry.</p>
+<p>I should have listened with more patience instead of rushing to say something. You deserve to be heard without having to explain your heart a hundred times.</p>
+<p>If you want to tell me how you felt, I’ll try to listen properly—not argue with your feelings, not brush them aside, just understand. And if you need a little space, I’ll respect that too. 💗</p>
+</div>
+<div class="cats"><img src="kitty-sorry.jpg" alt="Cute apologetic kitten"></div>
+<div class="nav"><button class="secondary" onclick="go(1)">← Back</button><button onclick="go(3)">Next page 💞</button></div>
+</section>
+
+<section class="page" data-page="3">
+<h2>🌙 Page 4 — I wish I had chosen better</h2>
+<div class="msg">
+<p>If I could gently rewind that moment, I would take a breath, think about your heart, and choose words that felt safe and kind.</p>
+<p>But I know I can’t undo it with a wish, a cute kitten, or a pretty page. What I can do is learn from it, be more thoughtful, and show through my actions that this apology means something.</p>
+<p>I’m sorry for the moment I didn’t do that. You deserved a gentler version of me. ✨</p>
+</div>
+<div class="nav"><button class="secondary" onclick="go(2)">← Back</button><button onclick="go(4)">Next page 🌸</button></div>
+</section>
+
+<section class="page" data-page="4">
+<h2>🎀 Page 5 — Little things I appreciate</h2>
+<div class="msg">
+<p>I appreciate the real you, Ashi. Not some imaginary perfect person—just you, with your own thoughts, your own moods, your own jokes, your own way of seeing the world.</p>
+<p>I love that a person can be a whole little universe, full of stories and dreams and things nobody else could ever copy. And I never want you to feel like you have to hide your universe to fit into mine.</p>
+<p>Keep your little sparkle. Keep your opinions. Keep the things that make you laugh. Keep being wonderfully, honestly you. 🌷💜</p>
+</div>
+<div class="cats"><img src="sorry-picture.jpg" alt="Cute little bunny and friend"></div>
+<div class="nav"><button class="secondary" onclick="go(3)">← Back</button><button onclick="go(5)">Next page 🐾</button></div>
+</section>
+
+<section class="page" data-page="5">
+<h2>🐱 Page 6 — A tiny kitty delivery</h2>
+<div class="msg">
+<p>This little kitty has a very important delivery. It walked through a flower garden, practiced saying sorry in the mirror, and brought a tiny note just for you. 🐾</p>
+<p>The note says: “I’m sorry, Ashi. I care about your feelings. I hope I can do better, and I’ll respect whatever time you need.”</p>
+<p>And then the kitty sits down, offers a flower, and waits patiently—because a sincere sorry should never come with a timer or a demand. 💌</p>
+</div>
+<video class="cat-video" controls playsinline preload="metadata" poster="kitty-sorry.jpg">
+<source src="sorry-background.mp4" type="video/mp4">
+Your browser cannot play this video.
+</video>
+<div class="nav"><button class="secondary" onclick="go(4)">← Back</button><button onclick="go(6)">Next page 💗</button></div>
+</section>
+
+<section class="page" data-page="6">
+<h2>💐 Page 7 — A little promise</h2>
+<div class="msg">
+<p>I can’t promise I’ll always say everything perfectly. But I can promise to try to pause, think, and speak with more care.</p>
+<p>I want to learn how to understand you better while still being honest about my own feelings too. We both deserve kindness, respect, and room to be ourselves.</p>
+<p>I’m sorry for my part in what happened. I hope my actions from now on can be gentler than the words that hurt you. No pressure to answer right away—just a heartfelt apology. 🌼</p>
+</div>
+<div class="nav"><button class="secondary" onclick="go(5)">← Back</button><button onclick="go(7)">Last page ✨</button></div>
+</section>
+
+<section class="page" data-page="7">
+<h2>💜 Page 8 — One last little note</h2>
+<div class="msg">
+<p>My little lily, if all these pages could fold into one tiny heart-shaped note, it would say:</p>
+<p><strong>I’m sorry. You matter. Your feelings matter. And I don’t want you to change who you are for me.</strong></p>
+<p>I hope this page brings even a tiny bit of softness to your day. You don’t have to forgive me before you’re ready. I’ll respect your feelings, and I’ll keep working on being more thoughtful.</p>
+<p>Here are one hundred thousand little sorrys—not to overwhelm you or ask for anything back, but to make this apology feel as big as the regret I have for choosing the wrong words. 💗</p>
+</div>
+<div class="final">A tiny bouquet of sorrys, just for you 🌷</div>
+<div class="sorry-area">
+<div class="sorry-count">100,000</div>
+<div>little sorrys 💗</div>
+<p>Tap below to reveal all 100,000. This text is created on the page when you open it.</p>
+<button id="showSorry">Open all 100,000 sorrys 💌</button>
+<div id="sorryWall" class="sorry-wall" hidden></div>
+</div>
+
+<div class="tap-cat-wrap">
+  <h2>🐱 One tiny last request…</h2>
+  <p class="msg" style="text-align:center">This little kitty is holding a heart and asking very politely…</p>
+  <img id="forgiveCat" class="tap-cat" src="kitty-sorry.jpg" alt="Cute kitty asking please forgive me">
+  <div class="tap-hint">Forgive me? 💗</div>
+  <div class="tap-count" id="tapCount">Tap the kitty 5 times to shower the page with hearts! (0/5)</div>
+  <p style="font-size:17px;color:#7c459a">Only if you want to, little lily 🌷</p>
+</div>
+<div id="forgivenReveal">
+  <h3>YAHOOO!! 🎉💗</h3>
+  <p><strong>You forgave me! 🥹</strong><br>I'm happy nowww!! 💕</p>
+  <p>Thank you, my little lily. Sending you a thousand tiny hearts and the happiest little dance! 🌸✨</p>
+  <video class="cat-video" controls playsinline preload="metadata" poster="kitty-sorry.jpg">
+    <source src="shinchan-dance.mp4" type="video/mp4">
+    Your browser cannot play this video.
+  </video>
+  <p style="font-size:24px;color:#9144ad"><strong>I AM HAPPY NOW!! 😭💗💃</strong></p>
+</div>
+
+<div class="nav"><button class="secondary" onclick="go(6)">← Back</button><button onclick="go(0)">Read again 🌸</button></div>
+</section>
+
+<div class="progress" id="progress">Page 1 of 8</div>
+<footer>Made with care and a sincere apology 💜<br>Not to rush forgiveness—only to say sorry, gently.</footer>
 </main>
 <script>
+function go(n){
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',Number(p.dataset.page)===n));
+  document.getElementById('progress').textContent='Page '+(n+1)+' of 8';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
 const wall=document.getElementById('sorryWall');
 document.getElementById('showSorry').addEventListener('click',()=>{
-  if(wall.childElementCount===0){
-    const fragment=document.createDocumentFragment();
-    for(let i=1;i<=10000;i++){
-      const span=document.createElement('span');
-      span.className='sorry-word';
-      span.textContent='Sorry 💗';
-      span.title='Sorry number '+i;
-      fragment.appendChild(span);
-    }
-    wall.appendChild(fragment);
+  if(!wall.dataset.made){
+    const chunk='Sorry 💗  •  ';
+    wall.textContent=chunk.repeat(100000);
+    wall.dataset.made='yes';
   }
   wall.hidden=!wall.hidden;
-  document.getElementById('showSorry').textContent=wall.hidden?'Open all 10,000 sorrys 💌':'Hide the 10,000 sorrys';
+  document.getElementById('showSorry').textContent=wall.hidden?'Open all 100,000 sorrys 💌':'Hide the 100,000 sorrys';
 });
-document.getElementById('bgVideo').play().catch(()=>{});
+
+const forgiveCat=document.getElementById('forgiveCat');
+const tapCount=document.getElementById('tapCount');
+const forgivenReveal=document.getElementById('forgivenReveal');
+let kittyTaps=0;
+function burstHearts(x,y){
+  const symbols=['💗','💕','💖','💘','❤️','💞'];
+  for(let i=0;i<18;i++){
+    const heart=document.createElement('span');
+    heart.className='heart-burst';
+    heart.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    heart.style.left=(x-12)+'px';
+    heart.style.top=(y-12)+'px';
+    heart.style.setProperty('--dx',((Math.random()-.5)*260)+'px');
+    heart.style.setProperty('--rot',((Math.random()-.5)*90)+'deg');
+    document.body.appendChild(heart);
+    heart.addEventListener('animationend',()=>heart.remove());
+  }
+}
+forgiveCat.addEventListener('click',(event)=>{
+  if(kittyTaps>=5)return;
+  kittyTaps++;
+  burstHearts(event.clientX,event.clientY);
+  tapCount.textContent='Tap the kitty 5 times… ('+kittyTaps+'/5) 💗';
+  forgiveCat.style.transform='scale(1.06)';
+  setTimeout(()=>forgiveCat.style.transform='',160);
+  if(kittyTaps===5){
+    forgivenReveal.style.display='block';
+    tapCount.textContent='Kitty sent all its hearts! 💞';
+    forgivenReveal.scrollIntoView({behavior:'smooth',block:'center'});
+    burstHearts(window.innerWidth/2,window.innerHeight/2);
+  }
+});
+
 </script>
 </body>
 </html>
